@@ -6,13 +6,13 @@ Daily automated pipeline that tracks **Data Scientist job postings** and keeps a
 *(Updated automatically every day)*  
 
 <!-- STATS_START -->
-**Last run:** Dec 02, 2026 at 06:00 AM EST  
+**Last run:** Dec 03, 2026 at 10:00 AM EST  
 
 | Metric                 | Value |
 |------------------------|-------|
-| Total jobs tracked     | 17055 |
-| Jobs collected today   | 2 |
-| New unique roles today | 2 |
+| Total jobs tracked     | 17085 |
+| Jobs collected today   | 30 |
+| New unique roles today | 30 |
 <!-- STATS_END -->
 
 ## Overview
